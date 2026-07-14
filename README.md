@@ -6,3 +6,4 @@ Foundry contributor:
 - cast opts cleanup — [#12705](https://github.com/foundry-rs/foundry/pull/12705)
 
 X: @tskoyo
+Telegram: @tskoyo
