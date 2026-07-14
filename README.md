@@ -5,5 +5,5 @@ Foundry contributor:
 - cast trace depth flag — [#12643](https://github.com/foundry-rs/foundry/pull/12643)
 - cast opts cleanup — [#12705](https://github.com/foundry-rs/foundry/pull/12705)
 
-X: @tskoyo
+X: @tskoyo<br>
 Telegram: @tskoyo
