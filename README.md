@@ -2,8 +2,8 @@ Rust / Ethereum execution-layer tooling. revm, reth, alloy.
 
 Contributions:
 
-- Foundry ([PRs](https://github.com/foundry-rs/foundry/pulls?q=is%3Apr+author%3Atskoyo+is%3Aclosed))
-- Foundry book ([PRs](https://github.com/foundry-rs/book/pulls?q=is%3Apr+author%3Atskoyo+is%3Aclosed))
+- Foundry - [PRs](https://github.com/foundry-rs/foundry/pulls?q=is%3Apr+author%3Atskoyo+is%3Aclosed)
+- Foundry book - [PRs](https://github.com/foundry-rs/book/pulls?q=is%3Apr+author%3Atskoyo+is%3Aclosed)
 
 <!--
 - EIP-4788 (beacon block root) — [#15371](https://github.com/foundry-rs/foundry/pull/15371)
