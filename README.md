@@ -2,7 +2,7 @@ Rust / Ethereum execution-layer tooling. revm, reth, alloy.
 
 Contributions:
 
-- Foundry - [PRs]([https://github.com/foundry-rs/foundry/pulls?q=is%3Apr+author%3Atskoyo+is%3Aclosed](https://github.com/foundry-rs/foundry/pulls?q=is%3Apr+author%3Atskoyo+is%3Aclosed+is%3Amerged))
+- Foundry - [PRs](https://github.com/foundry-rs/foundry/pulls?q=is%3Apr+author%3Atskoyo+is%3Aclosed+is%3Amerged)
 - Foundry book - [PRs](https://github.com/foundry-rs/book/pulls?q=is%3Apr+author%3Atskoyo+is%3Aclosed)
 
 <!--
